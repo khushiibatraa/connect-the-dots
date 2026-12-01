@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --plum: #160F20;
+  --navy: #182638;
+  --cosmic: #0C101B;
+  --soft-pink: #EA9AB8;
+  --lavender: #A99ACB;
+  --starlight: #F7F0EC;
+  --antique-gold: #C5A46D;
+  --muted-blue: #52718A;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  width: 100%;
+  background-color: #0C101B;
+  color: #F7F0EC;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(12, 16, 27, 0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(169, 154, 203, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(234, 154, 184, 0.45);
+}
+
+/* Celestial surface styling - atmospheric, not flat SaaS cards */
+.celestial-panel {
+  background: radial-gradient(circle at top left, rgba(24, 38, 56, 0.68), rgba(22, 15, 32, 0.78) 65%, rgba(12, 16, 27, 0.88));
+  border: 1px solid rgba(169, 154, 203, 0.18);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(247, 240, 236, 0.08);
+  backdrop-filter: blur(14px);
+}
+
+.celestial-pill {
+  background: rgba(22, 15, 32, 0.72);
+  border: 1px solid rgba(234, 154, 184, 0.22);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(247, 240, 236, 0.06);
+  backdrop-filter: blur(10px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
